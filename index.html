@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Velocity Drive | Premium Car Showroom</title>
+    <!-- Tailwind CSS CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Neon Glow Custom Styles */
+        .neon-text-cyan { text-shadow: 0 0 10px rgba(6, 182, 212, 0.6); }
+        .neon-border-pink:hover { box-shadow: 0 0 20px rgba(236, 72, 153, 0.6); }
+        .neon-border-cyan:hover { box-shadow: 0 0 20px rgba(6, 182, 212, 0.6); }
+        .neon-border-amber:hover { box-shadow: 0 0 20px rgba(245, 158, 11, 0.6); }
+        .neon-border-emerald:hover { box-shadow: 0 0 20px rgba(16, 185, 129, 0.6); }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-pink-500 selection:text-white">
+
+    <!-- NAVIGATION MENU -->
+    <header class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur-md border-b border-slate-800 shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center space-x-2 text-2xl font-black tracking-wider text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-pink-500">
+                <i class="fa-solid fa-gauge-high text-cyan-400"></i>
+                <span>VELOCITY<span class="text-pink-500">DRIVE</span></span>
+            </a>
+            
+            <nav class="hidden md:flex space-x-8 font-semibold tracking-wide">
+                <a href="index.html" class="text-cyan-400 hover:text-pink-500 transition-colors duration-300">Home</a>
+                <a href="collection.html" class="hover:text-cyan-400 transition-colors duration-300">Collection</a>
+                <a href="services.html" class="hover:text-amber-400 transition-colors duration-300">Services</a>
+                <a href="about.html" class="hover:text-emerald-400 transition-colors duration-300">About Us</a>
+                <a href="contact.html" class="hover:text-pink-500 transition-colors duration-300">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION WITH COLORFUL BACKGROUND & ANIMATED TEXT -->
+    <section class="relative h-[80vh] flex items-center justify-center bg-cover bg-center overflow-hidden" style="background-image: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.85)), url('https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&q=80&w=1920');">
+        
+        <!-- Cyberpunk Illustration Grid & Neon Radial Glow Overlay -->
+        <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(6,182,212,0.15)_0,transparent_100%)]"></div>
+        <div class="absolute inset-0 opacity-10 bg-[linear-gradient(to_right,#06b6d4_1px,transparent_1px),linear-gradient(to_bottom,#06b6d4_1px,transparent_1px)] bg-[size:4rem_4rem]"></div>
+        
+        <!-- Custom Animation Styles -->
+        <style>
+            @keyframes smoothFloat {
+                0%, 100% { transform: translateY(0px) scale(1); }
+                50% { transform: translateY(-12px) scale(1.02); }
+            }
+            .animate-moving-text {
+                animation: smoothFloat 4s ease-in-out infinite;
+                display: inline-block;
+            }
+        </style>
+        
+        <div class="relative max-w-4xl mx-auto z-10 text-center px-4">
+            <span class="px-4 py-1.5 bg-cyan-500/10 text-cyan-400 rounded-full text-xs font-bold uppercase tracking-widest border border-cyan-500/20">Welcome To The Future of Driving</span>
+            
+            <!-- Moving Text Container -->
+            <div class="animate-moving-text block select-none">
+                <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight mt-6 mb-6 filter drop-shadow-[0_5px_15px_rgba(6,182,212,0.4)]">
+                    Find Your <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-pink-500 to-amber-400 neon-text-cyan">Dream Supercar</span>
+                </h1>
+            </div>
+            
+            <p class="text-slate-300 text-lg md:text-xl max-w-2xl mx-auto mb-10">
+                Explore our ultra-luxurious fleet of sports, electric, and premium hypercars ready to redefine your journey.
+            </p>
+            <a href="collection.html" class="bg-gradient-to-r from-cyan-500 to-pink-500 text-slate-950 font-bold px-8 py-4 rounded-xl shadow-lg hover:opacity-90 transition-all inline-block neon-border-cyan">Explore Collection</a>
+        </div>
+    </section>
+
+    <!-- BONUS ADDITION: WHY CHOOSE US -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-b border-slate-900">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-slate-900/60 p-6 rounded-2xl border border-slate-800/80 flex items-center space-x-4">
+                <div class="text-cyan-400 text-3xl"><i class="fa-solid fa-handshake-simple"></i></div>
+                <div>
+                    <h3 class="font-bold text-white">Bespoke Financing</h3>
+                    <p class="text-slate-400 text-xs mt-1">Tailored corporate & private payment schemes.</p>
+                </div>
+            </div>
+            <div class="bg-slate-900/60 p-6 rounded-2xl border border-slate-800/80 flex items-center space-x-4">
+                <div class="text-pink-500 text-3xl"><i class="fa-solid fa-shield-halved"></i></div>
+                <div>
+                    <h3 class="font-bold text-white">Certified Track-Tested</h3>
+                    <p class="text-slate-400 text-xs mt-1">Every machine undergoes 150+ multi-point diagnostics.</p>
+                </div>
+            </div>
+            <div class="bg-slate-900/60 p-6 rounded-2xl border border-slate-800/80 flex items-center space-x-4">
+                <div class="text-amber-500 text-3xl"><i class="fa-solid fa-truck-fast"></i></div>
+                <div>
+                    <h3 class="font-bold text-white">Enclosed VIP Delivery</h3>
+                    <p class="text-slate-400 text-xs mt-1">Direct safe transit using luxury custom container rigs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CAR FLEET SHOWCASE -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12">
+            <div>
+                <h2 class="text-3xl md:text-4xl font-bold tracking-tight">Featured Fleet</h2>
+                <p class="text-slate-400 mt-2">Handpicked premium beasts curated just for you</p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Card 1 -->
+            <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-800 transition-all duration-300 hover:-translate-y-2 neon-border-pink group">
+                <div class="relative h-60 overflow-hidden bg-slate-800">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=800" alt="Sports Car" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <span class="absolute top-4 left-4 bg-pink-600 text-white font-bold text-xs px-3 py-1 rounded-full uppercase tracking-wider shadow-lg">Hypercar</span>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold text-white mb-2">Apex Phantom GT</h3>
+                    <div class="flex justify-between items-center text-slate-400 text-sm mb-4">
+                        <span><i class="fa-solid fa-gauge text-pink-500 mr-1"></i> 320 km/h</span>
+                        <span><i class="fa-solid fa-bolt text-pink-500 mr-1"></i> V8 Twin Turbo</span>
+                    </div>
+                    <hr class="border-slate-800 my-4" />
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <p class="text-xs text-slate-500 uppercase font-semibold">Special Price</p>
+                            <p class="text-2xl font-black text-pink-500">$245,000</p>
+                        </div>
+                        <a href="https://wa.me/923327469126?text=Hi,%20I%27m%20interested%20in%20the%20Apex%20Phantom%20GT" class="bg-pink-600 hover:bg-pink-700 text-white font-bold px-4 py-2 rounded-xl text-sm transition-colors duration-200">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-800 transition-all duration-300 hover:-translate-y-2 neon-border-cyan group">
+                <div class="relative h-60 overflow-hidden bg-slate-800">
+                    <img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&q=80&w=800" alt="Electric SUV" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <span class="absolute top-4 left-4 bg-cyan-500 text-slate-950 font-bold text-xs px-3 py-1 rounded-full uppercase tracking-wider shadow-lg">Electric Luxury</span>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold text-white mb-2">Volt Horizon E-SUV</h3>
+                    <div class="flex justify-between items-center text-slate-400 text-sm mb-4">
+                        <span><i class="fa-solid fa-charging-station text-cyan-400 mr-1"></i> 650 km Range</span>
+                        <span><i class="fa-solid fa-leaf text-cyan-400 mr-1"></i> Dual Motor AWD</span>
+                    </div>
+                    <hr class="border-slate-800 my-4" />
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <p class="text-xs text-slate-500 uppercase font-semibold">MSRP Price</p>
+                            <p class="text-2xl font-black text-cyan-400">$119,900</p>
+                        </div>
+                        <a href="https://wa.me/923327469126?text=Hi,%20I%27m%20interested%20in%20the%20Volt%20Horizon%20E-SUV" class="bg-cyan-500 hover:bg-cyan-600 text-slate-950 font-bold px-4 py-2 rounded-xl text-sm transition-colors duration-200">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="bg-slate-900 rounded-2xl overflow-hidden border border-slate-800 transition-all duration-300 hover:-translate-y-2 neon-border-amber group">
+                <div class="relative h-60 overflow-hidden bg-slate-800">
+                    <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&q=80&w=800" alt="Classic Cruiser" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                    <span class="absolute top-4 left-4 bg-amber-500 text-slate-950 font-bold text-xs px-3 py-1 rounded-full uppercase tracking-wider shadow-lg">Grand Tourer</span>
+                </div>
+                <div class="p-6">
+                    <h3 class="text-2xl font-bold text-white mb-2">Vanguard Zenith GT</h3>
+                    <div class="flex justify-between items-center text-slate-400 text-sm mb-4">
+                        <span><i class="fa-solid fa-couch text-amber-500 mr-1"></i> Bespoke Leather</span>
+                        <span><i class="fa-solid fa-horse-head text-amber-500 mr-1"></i> 620 Horsepower</span>
+                    </div>
+                    <hr class="border-slate-800 my-4" />
+                    <div class="flex justify-between items-center">
+                        <div>
+                            <p class="text-xs text-slate-500 uppercase font-semibold">Starting From</p>
+                            <p class="text-2xl font-black text-amber-500">$189,500</p>
+                        </div>
+                        <a href="https://wa.me/923327469126?text=Hi,%20I%27m%20interested%20in%20the%20Vanguard%20Zenith%20GT" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-4 py-2 rounded-xl text-sm transition-colors duration-200">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW ADDITION: SHOWROOM WORKING HOURS SECTION -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 border-t border-slate-900">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-cyan-400 text-xs uppercase tracking-widest font-extrabold">Timing Configuration</span>
+                <h2 class="text-3xl md:text-4xl font-bold tracking-tight mt-2 mb-4">Plan Your VIP Visit</h2>
+                <p class="text-slate-400 leading-relaxed mb-6">Our flagship showroom operates across flexible parameters designed to let premium clients evaluate performance cars in custom private sessions. Reach out beforehand to book dynamic closed-floor slots.</p>
+                <div class="bg-slate-900/40 border border-slate-800 p-4 rounded-xl flex items-center space-x-3 text-slate-300 text-sm">
+                    <i class="fa-solid fa-circle-exclamation text-amber-500 text-lg"></i>
+                    <span>Private test drives must be pre-scheduled 24 hours prior via WhatsApp.</span>
+                </div>
+            </div>
+            
+            <div class="bg-slate-900 border border-slate-800 rounded-2xl p-8 shadow-2xl neon-border-amber transition-all duration-300">
+                <h3 class="text-xl font-bold text-white mb-6 flex items-center"><i class="fa-regular fa-clock text-amber-500 mr-3"></i>Operation Hours Breakdown</h3>
+                <div class="space-y-4">
+                    <div class="flex justify-between items-center border-b border-slate-800/60 pb-3">
+                        <span class="text-slate-300 font-medium">Monday - Friday</span>
+                        <span class="text-cyan-400 font-mono font-bold">09:00 AM - 09:00 PM</span>
+                    </div>
+                    <div class="flex justify-between items-center border-b border-slate-800/60 pb-3">
+                        <span class="text-slate-300 font-medium">Saturday</span>
+                        <span class="text-cyan-400 font-mono font-bold">10:00 AM - 06:00 PM</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-slate-400">Sunday</span>
+                        <span class="text-pink-500 font-bold uppercase tracking-wider text-xs bg-pink-500/10 px-3 py-1 rounded border border-pink-500/20">Closed for Private Viewings</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW ADDITION: ENGLISH CUSTOMER REVIEWS (TESTIMONIALS) -->
+    <section class="bg-slate-950 py-16 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-pink-500 text-xs uppercase tracking-widest font-extrabold">Client Feedback</span>
+                <h2 class="text-3xl md:text-4xl font-bold tracking-tight mt-2">What Our Elite Buyers Say</h2>
+                <p class="text-slate-400 mt-3">Verified reviews from owners who acquired their supercars via Velocity Drive.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between neon-border-cyan transition-all duration-300">
+                    <div>
+                        <div class="flex text-amber-400 mb-4 text-xs space-x-0.5">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-300 text-sm leading-relaxed italic">"Buying the Apex Phantom GT from them was an absolutely immaculate experience. The enclosed delivery rig setup was perfectly managed, and the performance specs are exactly as advertised."</p>
+                    </div>
+                    <div class="mt-6 flex items-center space-x-3 border-t border-slate-800 pt-4">
+                        <div class="w-10 h-10 rounded-full bg-cyan-500 flex items-center justify-center text-slate-950 font-black text-xs">AS</div>
+                        <div>
+                            <h4 class="text-sm font-bold text-white">Alexander S.</h4>
+                            <span class="text-xs text-cyan-400">Hypercar Collector</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between neon-border-pink transition-all duration-300">
+                    <div>
+                        <div class="flex text-amber-400 mb-4 text-xs space-x-0.5">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-300 text-sm leading-relaxed italic">"Extremely structured consultation metrics. They handled the bespoke financial layouts effortlessly for our company fleet's brand new Volt Horizon acquisition."</p>
+                    </div>
+                    <div class="mt-6 flex items-center space-x-3 border-t border-slate-800 pt-4">
+                        <div class="w-10 h-10 rounded-full bg-pink-500 flex items-center justify-center text-slate-950 font-black text-xs">HE</div>
+                        <div>
+                            <h4 class="text-sm font-bold text-white">Helena E.</h4>
+                            <span class="text-xs text-pink-500">Managing Director</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl flex flex-col justify-between neon-border-emerald transition-all duration-300">
+                    <div>
+                        <div class="flex text-amber-400 mb-4 text-xs space-x-0.5">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-slate-300 text-sm leading-relaxed italic">"Their after-sales tracking dashboard setup is exceptional. The diagnostics test report gave me 100% security on purchasing my custom Grand Tourer platform."</p>
+                    </div>
+                    <div class="mt-6 flex items-center space-x-3 border-t border-slate-800 pt-4">
+                        <div class="w-10 h-10 rounded-full bg-emerald-500 flex items-center justify-center text-slate-950 font-black text-xs">KM</div>
+                        <div>
+                            <h4 class="text-sm font-bold text-white">Khurram M.</h4>
+                            <span class="text-xs text-emerald-400">Verified GT Owner</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT, ADDRESS & GOOGLE MAP SECTION -->
+    <section class="bg-slate-900/50 border-t border-b border-slate-800 py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <div>
+                    <span class="text-pink-500 text-xs uppercase tracking-widest font-extrabold">Visit Our Showroom</span>
+                    <h2 class="text-3xl md:text-4xl font-bold mt-2 mb-8">Let's Get You Behind The Wheel</h2>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-cyan-500/10 rounded-xl border border-cyan-500/30 flex items-center justify-center text-cyan-400 text-xl">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-white">Main Showroom Location</h4>
+                                <p class="text-slate-400 mt-1">Main National Highway, Near Elite Business Hub,<br>Qazi Ahmed, District Shaheed Benazirabad, Sindh, Pakistan.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start space-x-4">
+                            <div class="flex-shrink-0 w-12 h-12 bg-pink-500/10 rounded-xl border border-pink-500/30 flex items-center justify-center text-pink-500 text-xl">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-white">Call Sales Team</h4>
+                                <p class="text-slate-400 mt-1">Mon - Sat (9:00 AM to 9:00 PM)</p>
+                                <a href="tel:+923327469126" class="text-xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-pink-500 hover:opacity-80 block mt-1">+92 332 7469126</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-6 border-t border-slate-800">
+                        <a href="https://wa.me/923327469126" class="inline-flex items-center space-x-3 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-6 py-4 rounded-xl shadow-lg shadow-emerald-900/30 transition-all duration-300 transform hover:-translate-y-1">
+                            <i class="fa-brands fa-whatsapp text-2xl"></i>
+                            <span>Chat Live via WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="w-full h-96 rounded-2xl overflow-hidden border-2 border-slate-800 shadow-2xl relative">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14366.568433989938!2d68.31846175!3d26.24083595!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x394c1628efb54625%3A0x6b4fb6c5dbbc2f4e!2sQazi%20Ahmed%2C%20Shaheed%20Benazirabad%2C%20Sindh%2C%20Pakistan!5e0!3m2!1sen!2s!4v1710000000000!5m2!1sen!2s" 
+                        class="w-full h-full border-0 filter invert-[90%] hue-rotate-[180deg] contrast-[100%]" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 py-8 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center text-sm text-slate-500">
+            <p>&copy; 2026 Velocity Drive. All Rights Reserved.</p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="about.html" class="hover:text-slate-300">Privacy Policy</a>
+                <a href="services.html" class="hover:text-slate-300">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- STICKY FLOATING WHATSAPP CONNECT BUTTON -->
+    <a href="https://wa.me/923327469126?text=Hi!%20I%27ve%20visited%20your%20Car%20Showroom%20website%20and%20want%20more%20details." 
+       class="fixed bottom-6 right-6 z-50 bg-emerald-500 hover:bg-emerald-600 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl transition-all duration-300 hover:scale-110 shadow-emerald-500/30 animate-bounce"
+       title="Connect via WhatsApp">
+         <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="main.js"></script>
+
+</body>
+</html>
